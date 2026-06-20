@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>假如云南景点也有八卦</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- 开场页 -->
+
+<div id="startScreen">
+
+    <div class="start-content">
+
+        <h1>云南八卦地图</h1>
+
+        <p>点击开启云南吃瓜之旅</p>
+
+
+        <button id="startBtn">
+
+            开始探索
+
+        </button>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- 音乐按钮 -->
+
+<div class="music-btn" onclick="toggleMusic()">
+
+🎵
+
+</div>
+
+
+
+
+
+<!-- 主页面 -->
+
+<div class="container">
+
+
+<h1>
+
+假如云南景点也有八卦
+
+</h1>
+
+
+<p class="subtitle">
+
+如果景点也会上热搜，它们会爆出什么瓜？
+
+</p>
+
+
+
+
+
+<div class="map">
+
+
+<img src="images/yunnan-map.jpg">
+
+
+
+
+
+<button class="spot xishuang"
+
+onclick="showInfo('xishuang')">
+
+</button>
+
+
+
+
+<button class="spot shilin"
+
+onclick="showInfo('shilin')">
+
+</button>
+
+
+
+
+<button class="spot erhai"
+
+onclick="showInfo('erhai')">
+
+</button>
+
+
+
+
+<button class="spot yulong"
+
+onclick="showInfo('yulong')">
+
+</button>
+
+
+
+
+<button class="spot luguhu"
+
+onclick="showInfo('luguhu')">
+
+</button>
+
+
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<!-- 弹窗 -->
+
+
+<div class="popup" id="popup">
+
+
+<div class="card">
+
+
+<span onclick="closeInfo()">
+
+×
+
+</span>
+
+
+
+<img id="placeImg">
+
+
+
+<h2 id="title"></h2>
+
+
+
+<p id="text"></p>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<audio id="bgm" loop>
+
+<source src="music/bgm.mp3">
+
+</audio>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+
+</html>
